@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "title": "What is a Stablecoin?",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "reward": "0.10",
+    "description": "Learn about stablecoins and how they maintain their value.",
+    "questions": [
+      { 
+        "q": "Does 1 cUSD always equal $1?", 
+        "options": ["Yes", "No"], 
+        "answer": 0 
+      },
+      { 
+        "q": "What makes a stablecoin 'stable'?", 
+        "options": ["It's pegged to a stable asset like USD", "It never changes price", "It's backed by gold only"], 
+        "answer": 0 
+      },
+      { 
+        "q": "Which is an example of a stablecoin?", 
+        "options": ["Bitcoin", "cUSD", "Ethereum"], 
+        "answer": 1 
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Understanding Blockchain",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "reward": "0.10",
+    "description": "Discover how blockchain technology works and why it's secure.",
+    "questions": [
+      { 
+        "q": "What is a blockchain?", 
+        "options": ["A type of cryptocurrency", "A distributed ledger technology", "A banking system"], 
+        "answer": 1 
+      },
+      { 
+        "q": "Can blockchain transactions be easily changed or deleted?", 
+        "options": ["Yes, by anyone", "No, they are immutable", "Only by banks"], 
+        "answer": 1 
+      },
+      { 
+        "q": "What makes blockchain secure?", 
+        "options": ["Cryptography and decentralization", "A single company controls it", "It's stored on one computer"], 
+        "answer": 0 
+      },
+      { 
+        "q": "What is a 'block' in blockchain?", 
+        "options": ["A group of transactions", "A type of coin", "A wallet"], 
+        "answer": 0 
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Saving Money Wisely",
+    "category": "Personal Finance",
+    "difficulty": "Beginner",
+    "reward": "0.15",
+    "description": "Learn essential saving strategies for financial security.",
+    "questions": [
+      { 
+        "q": "What percentage of your income should you try to save?", 
+        "options": ["0%", "At least 10-20%", "100%"], 
+        "answer": 1 
+      },
+      { 
+        "q": "What is an emergency fund?", 
+        "options": ["Money for vacations", "Savings for unexpected expenses", "Investment money"], 
+        "answer": 1 
+      },
+      { 
+        "q": "How many months of expenses should an emergency fund cover?", 
+        "options": ["1 month", "3-6 months", "1 week"], 
+        "answer": 1 
+      },
+      { 
+        "q": "Is it better to save before or after spending?", 
+        "options": ["Before (pay yourself first)", "After", "Doesn't matter"], 
+        "answer": 0 
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "What is DeFi?",
+    "category": "DeFi",
+    "difficulty": "Intermediate",
+    "reward": "0.20",
+    "description": "Explore decentralized finance and its advantages.",
+    "questions": [
+      { 
+        "q": "What does DeFi stand for?", 
+        "options": ["Digital Finance", "Decentralized Finance", "Defined Finance"], 
+        "answer": 1 
+      },
+      { 
+        "q": "Do you need a bank account to use DeFi?", 
+        "options": ["Yes, always", "No, just a crypto wallet", "Only for large amounts"], 
+        "answer": 1 
+      },
+      { 
+        "q": "What is a key benefit of DeFi?", 
+        "options": ["Higher fees", "24/7 access without intermediaries", "Slower transactions"], 
+        "answer": 1 
+      },
+      { 
+        "q": "What is 'yield farming' in DeFi?", 
+        "options": ["Growing crops", "Earning rewards by providing liquidity", "Mining Bitcoin"], 
+        "answer": 1 
+      },
+      { 
+        "q": "Are DeFi protocols controlled by a single company?", 
+        "options": ["Yes", "No, they are decentralized", "Only some of them"], 
+        "answer": 1 
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Smart Budgeting",
+    "category": "Personal Finance",
+    "difficulty": "Intermediate",
+    "reward": "0.15",
+    "description": "Master the art of creating and sticking to a budget.",
+    "questions": [
+      { 
+        "q": "What is the 50/30/20 budgeting rule?", 
+        "options": ["50% needs, 30% wants, 20% savings", "50% savings, 30% needs, 20% wants", "Equal split"], 
+        "answer": 0 
+      },
+      { 
+        "q": "Should you track your expenses?", 
+        "options": ["No, it's too much work", "Yes, to understand spending patterns", "Only once a year"], 
+        "answer": 1 
+      },
+      { 
+        "q": "What is a 'need' vs a 'want'?", 
+        "options": ["They're the same", "Needs are essential, wants are optional", "Wants are more important"], 
+        "answer": 1 
+      },
+      { 
+        "q": "How often should you review your budget?", 
+        "options": ["Never", "Monthly or when income changes", "Every 5 years"], 
+        "answer": 1 
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Crypto Wallets 101",
+    "category": "Basics",
+    "difficulty": "Beginner",
+    "reward": "0.10",
+    "description": "Learn how to safely store and manage your cryptocurrency.",
+    "questions": [
+      { 
+        "q": "What is a crypto wallet?", 
+        "options": ["A physical wallet", "A digital tool to store crypto keys", "A bank account"], 
+        "answer": 1 
+      },
+      { 
+        "q": "Should you share your private key?", 
+        "options": ["Yes, with friends", "No, never", "Only with banks"], 
+        "answer": 1 
+      },
+      { 
+        "q": "What happens if you lose your private key?", 
+        "options": ["You can recover it easily", "You lose access to your funds", "Nothing"], 
+        "answer": 1 
+      },
+      { 
+        "q": "What is a 'seed phrase'?", 
+        "options": ["A password", "A backup phrase to recover your wallet", "Your username"], 
+        "answer": 1 
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Understanding Interest",
+    "category": "Personal Finance",
+    "difficulty": "Intermediate",
+    "reward": "0.20",
+    "description": "Learn how interest works and how it affects your money.",
+    "questions": [
+      { 
+        "q": "What is compound interest?", 
+        "options": ["Interest on interest", "Simple interest", "No interest"], 
+        "answer": 0 
+      },
+      { 
+        "q": "Is compound interest good for savings?", 
+        "options": ["No", "Yes, it grows your money faster", "Only for loans"], 
+        "answer": 1 
+      },
+      { 
+        "q": "What is APR?", 
+        "options": ["Annual Percentage Rate", "A type of coin", "A wallet"], 
+        "answer": 0 
+      },
+      { 
+        "q": "Does starting to save early make a big difference?", 
+        "options": ["No difference", "Yes, due to compound interest", "Only if you save a lot"], 
+        "answer": 1 
+      },
+      { 
+        "q": "Is high interest good on a loan?", 
+        "options": ["Yes", "No, you pay more", "Doesn't matter"], 
+        "answer": 1 
+      }
+    ]
+  }
+]

@@ -1,59 +1,28 @@
-# pesa-smart
+# PesaSmart
 
-A new Celo blockchain project
+Mobile-first "Learn-to-Earn" application on Celo.
 
-A modern Celo blockchain application built with Next.js, TypeScript, and Turborepo.
+## Setup
 
-## Getting Started
+1.  **Install Dependencies**:
+    ```bash
+    pnpm install
+    ```
 
-1. Install dependencies:
-   ```bash
-   pnpm install
-   ```
+2.  **Smart Contract**:
+    *   Navigate to `apps/contracts`.
+    *   Compile: `npm run compile`.
+    *   Deploy: `npx hardhat ignition deploy ignition/modules/PesaSmartFaucet.ts --network alfajores`.
+    *   Copy the deployed address.
 
-2. Start the development server:
-   ```bash
-   pnpm dev
-   ```
+3.  **Frontend**:
+    *   Navigate to `apps/web`.
+    *   Copy `.env.template` to `.env.local`.
+    *   Update `NEXT_PUBLIC_FAUCET_ADDRESS` with the deployed address.
+    *   Run: `npm run dev`.
 
-3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+## Features
 
-## Project Structure
-
-This is a monorepo managed by Turborepo with the following structure:
-
-- `apps/web` - Next.js application with embedded UI components and utilities
-- `apps/hardhat` - Smart contract development environment
-
-## Available Scripts
-
-- `pnpm dev` - Start development servers
-- `pnpm build` - Build all packages and apps
-- `pnpm lint` - Lint all packages and apps
-- `pnpm type-check` - Run TypeScript type checking
-
-### Smart Contract Scripts
-
-- `pnpm contracts:compile` - Compile smart contracts
-- `pnpm contracts:test` - Run smart contract tests
-- `pnpm contracts:deploy` - Deploy contracts to local network
-- `pnpm contracts:deploy:alfajores` - Deploy to Celo Alfajores testnet
-- `pnpm contracts:deploy:sepolia` - Deploy to Celo Sepolia testnet
-- `pnpm contracts:deploy:celo` - Deploy to Celo mainnet
-
-## Tech Stack
-
-- **Framework**: Next.js 14 with App Router
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **UI Components**: shadcn/ui
-- **Smart Contracts**: Hardhat with Viem
-- **Monorepo**: Turborepo
-- **Package Manager**: PNPM
-
-## Learn More
-
-- [Next.js Documentation](https://nextjs.org/docs)
-- [Celo Documentation](https://docs.celo.org/)
-- [Turborepo Documentation](https://turbo.build/repo/docs)
-- [shadcn/ui Documentation](https://ui.shadcn.com/)
+*   **Learn**: Take quizzes on financial literacy.
+*   **Earn**: Get paid in cUSD for passing quizzes.
+*   **MiniPay**: Optimized for Opera Mini with invisible wallet connection.

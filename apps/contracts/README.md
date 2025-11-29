@@ -14,11 +14,11 @@ pnpm compile
 # Run tests
 pnpm test
 
+# Deploy to Sepolia testnet (RECOMMENDED for MiniPay)
+pnpm deploy:sepolia
+
 # Deploy to Alfajores testnet
 pnpm deploy:alfajores
-
-# Deploy to Sepolia testnet
-pnpm deploy:sepolia
 
 # Deploy to Celo mainnet
 pnpm deploy:celo
@@ -29,34 +29,39 @@ pnpm deploy:celo
 - `pnpm compile` - Compile smart contracts
 - `pnpm test` - Run contract tests
 - `pnpm deploy` - Deploy to local network
+- `pnpm deploy:sepolia` - Deploy to Celo Sepolia testnet (RECOMMENDED)
 - `pnpm deploy:alfajores` - Deploy to Celo Alfajores testnet
-- `pnpm deploy:sepolia` - Deploy to Celo Sepolia testnet
 - `pnpm deploy:celo` - Deploy to Celo mainnet
 - `pnpm verify` - Verify contracts on Celoscan
 - `pnpm clean` - Clean artifacts and cache
 
 ## 🌐 Networks
 
-### Celo Mainnet
-- **Chain ID**: 42220
-- **RPC URL**: https://forno.celo.org
-- **Explorer**: https://celoscan.io
+### Sepolia Testnet (RECOMMENDED for MiniPay)
+
+- **Chain ID**: 11142220
+- **RPC URL**: https://forno.celo-sepolia.celo-testnet.org
+- **Explorer**: https://celo-sepolia.blockscout.com
+- **Faucet**: https://faucet.celo.org/celo-sepolia
+- **Note**: This is the recommended testnet for Celo MiniPay development
 
 ### Alfajores Testnet
+
 - **Chain ID**: 44787
 - **RPC URL**: https://alfajores-forno.celo-testnet.org
 - **Explorer**: https://alfajores.celoscan.io
 - **Faucet**: https://faucet.celo.org
 
-### Sepolia Testnet
-- **Chain ID**: 11142220
-- **RPC URL**: https://forno.celo-sepolia.celo-testnet.org
-- **Explorer**: https://celo-sepolia.blockscout.com
-- **Faucet**: https://faucet.celo.org/celo-sepolia
+### Celo Mainnet
+
+- **Chain ID**: 42220
+- **RPC URL**: https://forno.celo.org
+- **Explorer**: https://celoscan.io
 
 ## 🔧 Environment Setup
 
 1. Copy the environment template:
+
    ```bash
    cp .env.example .env
    ```
